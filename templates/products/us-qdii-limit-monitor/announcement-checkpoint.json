@@ -2115,7 +2115,7 @@
       "effective_date": "2026-11-30",
       "source_announcement_id": "AN202611271832088827:008971",
       "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202611271832088827_1.pdf",
-      "html_status": "待保存及回读"
+      "html_status": "保存成功且回读一致"
     },
     "008971|CNY|OTC|purchase|direct+agency:100+10->50+5|2026-11-30|AN202611271832088827": {
       "event_key": "008971|CNY|OTC|purchase|direct+agency:100+10->50+5|2026-11-30|AN202611271832088827",
@@ -2136,7 +2136,7 @@
       "effective_date": "2026-11-30",
       "source_announcement_id": "AN202611271832088827:008971",
       "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202611271832088827_1.pdf",
-      "html_status": "待保存及回读"
+      "html_status": "保存成功且回读一致"
     }
   },
   "future_effective": {},
