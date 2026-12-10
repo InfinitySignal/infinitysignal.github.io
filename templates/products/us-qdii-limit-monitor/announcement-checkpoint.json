@@ -2281,6 +2281,23 @@
       "readback": "成功；47,478 UTF-8字节",
       "impact": "首次读取未取得checkpoint内容；复读成功后继续处理，未发生覆盖",
       "next_action": "本轮已恢复并持久记录；后续按既定流程处理"
+    },
+    {
+      "failure_id": "20261210T091504+0800-html-readback-parameter-error",
+      "stage": "html_readback",
+      "timestamp": "2026-12-10T09:15:04+08:00",
+      "tool": "mcp__codex_apps__ifs_52dee04dbccc_getstoragecontents",
+      "target": "public/products/us-qdii-limit-monitor/items/monitor.html",
+      "request_summary": "首次保存后读取HTML回读时传入paths数组；该工具定义参数为单个path",
+      "request_sent": "true",
+      "error_code": null,
+      "error_message": "原始错误文本未保留；工具响应isError=true。状态码未提供。",
+      "category": "工具调用故障",
+      "retry_count": 1,
+      "retry_result": "按工具定义使用path重新读取成功；回读内容与保存内容完全一致",
+      "readback": "成功且一致；45,456字节",
+      "impact": "首次回读调用失败；HTML保存成功，随后读取校验通过，无内容影响",
+      "next_action": "后续读取使用path单路径参数；无需再次保存HTML"
     }
   ],
   "storage_compaction": {
