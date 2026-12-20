@@ -2211,6 +2211,47 @@
       "source_announcement_id": "AN202611271832088827:008971",
       "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202611271832088827_1.pdf",
       "html_status": "保存成功且回读一致"
+    },
+    "QDII|019441,019442|OTC|purchase+regular_investment|all-channel-strict<5|2026-12-11|AN202612111832598295": {
+      "event_key": "QDII|019441,019442|OTC|purchase+regular_investment|all-channel-strict<5|2026-12-11|AN202612111832598295",
+      "fund_codes": [
+        "019441",
+        "019442"
+      ],
+      "effective_date": "2026-12-11",
+      "old_rule": "019441 A/C原有直销低于100元、代销低于5元；019442同口径",
+      "new_rule": "A/C份额分别计算，每份额单账户全渠道单日申购及定投累计严格低于5元；5元不含",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202612111832598295_1.pdf",
+      "status": "sending",
+      "attempted_at": "2026-12-20T09:17:05+08:00",
+      "html_result": "saved_and_readback_match"
+    },
+    "QDII|160213|OTC|purchase+regular_investment|suspended->open<=10|2026-12-14|AN202612041832362004": {
+      "event_key": "QDII|160213|OTC|purchase+regular_investment|suspended->open<=10|2026-12-14|AN202612041832362004",
+      "fund_codes": [
+        "160213"
+      ],
+      "effective_date": "2026-12-14",
+      "old_rule": "暂停申购及定投",
+      "new_rule": "恢复申购及定投；单账户单日累计10元及以下（含），超额部分可能失败",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202612041832362004_1.pdf",
+      "status": "sending",
+      "attempted_at": "2026-12-20T09:17:05+08:00",
+      "html_result": "saved_and_readback_match"
+    },
+    "QDII|019547,019548|agency:QingdaoYicai|purchase|active->terminated|2026-12-18|AN202612171832806025": {
+      "event_key": "QDII|019547,019548|agency:QingdaoYicai|purchase|active->terminated|2026-12-18|AN202612171832806025",
+      "fund_codes": [
+        "019547",
+        "019548"
+      ],
+      "effective_date": "2026-12-18",
+      "old_rule": "青岛意才代销渠道销售",
+      "new_rule": "青岛意才代销申购渠道终止；基金其他渠道状态不因此改变",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202612171832806025_1.pdf",
+      "status": "sending",
+      "attempted_at": "2026-12-20T09:17:05+08:00",
+      "html_result": "saved_and_readback_match"
     }
   },
   "future_effective": {
