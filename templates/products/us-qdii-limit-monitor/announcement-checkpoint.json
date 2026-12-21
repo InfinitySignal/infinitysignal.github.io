@@ -1112,6 +1112,9 @@
     },
     "AN202612041832362004": {
       "parse_status": "success"
+    },
+    "AN202612201832924218": {
+      "parse_status": "success"
     }
   },
   "pending_announcements": {},
@@ -2285,22 +2288,64 @@
       "source_announcement_id": "AN202612181832847448:014978",
       "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202612181832847448_1.pdf",
       "announcement_date": "2026-12-18"
+    },
+    "AN202612201832924218:017028": {
+      "fund_code": "017028",
+      "currency": "CNY",
+      "channel": "all_applicable_sales_channels",
+      "business": "purchase",
+      "status": "temporarily_suspended",
+      "effective_date": "2026-12-25",
+      "termination_time": "2026-12-25",
+      "resume_date": "2026-12-28",
+      "source_announcement_id": "AN202612201832924218:017028",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202612201832924218_1.pdf",
+      "announcement_date": "2026-12-21",
+      "scope": "only 2026-12-25; next open day resumes"
+    },
+    "AN202612201832924218:017030": {
+      "fund_code": "017030",
+      "currency": "CNY",
+      "channel": "all_applicable_sales_channels",
+      "business": "purchase",
+      "status": "temporarily_suspended",
+      "effective_date": "2026-12-25",
+      "termination_time": "2026-12-25",
+      "resume_date": "2026-12-28",
+      "source_announcement_id": "AN202612201832924218:017030",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202612201832924218_1.pdf",
+      "announcement_date": "2026-12-21",
+      "scope": "only 2026-12-25; next open day resumes"
+    },
+    "AN202612201832924218:160213": {
+      "fund_code": "160213",
+      "currency": "CNY",
+      "channel": "all_applicable_sales_channels",
+      "business": "purchase",
+      "status": "temporarily_suspended",
+      "effective_date": "2026-12-25",
+      "termination_time": "2026-12-25",
+      "resume_date": "2026-12-28",
+      "source_announcement_id": "AN202612201832924218:160213",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202612201832924218_1.pdf",
+      "announcement_date": "2026-12-21",
+      "scope": "only 2026-12-25; next open day resumes"
     }
   },
   "last_scan_summary": {
-    "qbao_queried_at": "2026-12-20T09:16:11+08:00",
-    "raw_items": 892,
+    "qbao_queried_at": "2026-12-21T09:06:54+08:00",
+    "raw_items": 895,
     "pages": 5,
-    "unique_documents": 369,
-    "new_documents": 12,
-    "body_reads_success": 12,
+    "unique_documents": 370,
+    "new_documents": 1,
+    "body_reads_success": 1,
     "body_reads_missing": 0,
-    "applied_rules": 5,
+    "applied_rules": 0,
     "remaining_unparsed": 0,
     "remaining_rule_validation": 9,
-    "future_effective": 2,
+    "future_effective": 5,
     "conflicts": 1,
-    "actual_rule_changes": 4
+    "actual_rule_changes": 0
   },
   "rule_validation_pending": [
     {
