@@ -1115,6 +1115,9 @@
     },
     "AN202612201832924218": {
       "parse_status": "success"
+    },
+    "AN202612211832933188": {
+      "parse_status": "success"
     }
   },
   "pending_announcements": {},
@@ -2333,10 +2336,10 @@
     }
   },
   "last_scan_summary": {
-    "qbao_queried_at": "2026-12-21T09:06:54+08:00",
-    "raw_items": 895,
+    "qbao_queried_at": "2026-12-21T09:10:51+08:00",
+    "raw_items": 898,
     "pages": 5,
-    "unique_documents": 370,
+    "unique_documents": 371,
     "new_documents": 1,
     "body_reads_success": 1,
     "body_reads_missing": 0,
