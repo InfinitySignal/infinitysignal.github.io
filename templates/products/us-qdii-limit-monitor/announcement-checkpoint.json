@@ -2313,7 +2313,7 @@
     },
     "QDII|014978,040046|OTC|agency:QingdaoYicai|purchase|active->terminated|2026-12-22|AN202612181832847448": {
       "event_key": "QDII|014978,040046|OTC|agency:QingdaoYicai|purchase|active->terminated|2026-12-22|AN202612181832847448",
-      "status": "sending",
+      "status": "sent",
       "attempted_at": "2026-12-22T09:15:16+08:00",
       "fund_codes": [
         "014978",
@@ -2333,7 +2333,10 @@
       "effective_date": "2026-12-22",
       "source_announcement_id": "AN202612181832847448:014978",
       "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202612181832847448_1.pdf",
-      "html_result": "saved_and_readback_match"
+      "html_result": "saved_and_readback_match",
+      "sent_at": "2026-12-22T09:16:00+08:00",
+      "provider": "IFS Notifications",
+      "provider_success": true
     }
   },
   "future_effective": {
