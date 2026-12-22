@@ -3,7 +3,7 @@
   "monitor_version": "V1.7",
   "source": "Q宝全球投:list_qdii_announcements",
   "created_at": "2026-10-13T18:20:00+08:00",
-  "last_scan_at": "2026-12-22 01:11:31+08:00",
+  "last_scan_at": "2026-12-22T09:11:56+08:00",
   "last_completed_scan_at": "2026-10-27T19:02:31+08:00",
   "processed_announcements": {
     "AN202610121830361740": {
@@ -1815,7 +1815,7 @@
       "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202612181832847448_1.pdf",
       "announcement_date": "2026-12-18",
       "verification_level": "body_confirmed",
-      "verified_at": "2026-12-22 01:11:31+08:00",
+      "verified_at": "2026-12-22T09:11:56+08:00",
       "note": "仅该代销机构渠道终止；其他申购渠道状态不变。"
     },
     "014978|CNY|agency_sales:青岛意才基金销售有限公司|purchase|not_applicable_terminated": {
@@ -1835,7 +1835,7 @@
       "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202612181832847448_1.pdf",
       "announcement_date": "2026-12-18",
       "verification_level": "body_confirmed",
-      "verified_at": "2026-12-22 01:11:31+08:00",
+      "verified_at": "2026-12-22T09:11:56+08:00",
       "note": "仅该代销机构渠道终止；其他申购渠道状态不变。"
     }
   },
@@ -2357,7 +2357,7 @@
     }
   },
   "last_scan_summary": {
-    "qbao_queried_at": "2026-12-22 01:11:31Z",
+    "qbao_queried_at": "2026-12-22T09:11:56+08:00",
     "raw_items": 901,
     "pages": 5,
     "unique_documents": 372,
