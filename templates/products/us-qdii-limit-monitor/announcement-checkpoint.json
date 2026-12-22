@@ -2310,6 +2310,30 @@
       "sent_at": "2026-12-20T09:17:05+08:00",
       "provider": "IFS Notifications",
       "provider_success": true
+    },
+    "QDII|014978,040046|OTC|agency:QingdaoYicai|purchase|active->terminated|2026-12-22|AN202612181832847448": {
+      "event_key": "QDII|014978,040046|OTC|agency:QingdaoYicai|purchase|active->terminated|2026-12-22|AN202612181832847448",
+      "status": "sending",
+      "attempted_at": "2026-12-22T09:15:16+08:00",
+      "fund_codes": [
+        "014978",
+        "040046"
+      ],
+      "fund_names": [
+        "华安纳斯达克100ETF联接C",
+        "华安纳斯达克100ETF联接A"
+      ],
+      "currency": "CNY",
+      "channels": [
+        "agency_sales:青岛意才基金销售有限公司"
+      ],
+      "business": "purchase",
+      "old_rule": "青岛意才代销申购渠道原提供申购；其他渠道另行适用",
+      "new_rule": "青岛意才代销申购渠道终止，不影响其他渠道规则",
+      "effective_date": "2026-12-22",
+      "source_announcement_id": "AN202612181832847448:014978",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202612181832847448_1.pdf",
+      "html_result": "saved_and_readback_match"
     }
   },
   "future_effective": {
